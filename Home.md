@@ -12,5 +12,18 @@ brew cask install adoptopenjdk/openjdk/adoptopenjdk8</pre>
 </li>
     <li><h3> ต่อไปคือขึ้นตอนการ install fastlane ซึ่ง Fastlane คือ Tool ที่จะเข้ามาช่วยทำ Continuous Delivery เพื่อส่ง Build ของเราไปยัง Environment ต่างๆ ที่เราต้องการ ติดตั้งโดยพิมพ์โค้ดด้านล่างลงใน terminal</h3></li>
 <pre>brew cask install fastlane</pre>
-<li><h3>ติดตั้ง Jenkins ด้วยคำสั่งด้านล่าง หากทำสำเร็จจะได้ดังภาพ</h3>
+<li><h3>ติดตั้ง Jenkins ด้วยคำสั่งด้านล่าง</h3>
 <pre>brew install jenkins</pre>
+</li>
+<h1>😍 2. Compile Code ใน Jenkins</h1>
+<li><h3>ขั้นตอนแรกเลย Jenkins จะ start ที่ localhost:8080 เป็น default อยู่แล้ว แต่ก่อนหน้านั้นให้พิมพ์คำสั่งด้านล่างเพิ่อสั่งให้ jenkins ทำงาน จากนั้นเข้าไปที่ localhost:8080 จะได้ดังภาพ หาก login เข้ามาใน Dashboard แล้ว (ในที่นี้ขอใช้ภาพที่แคปปัจจุบัน)</h3></li>
+<pre>brew services start jenkins-lts</pre>
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Jenkins%20Dash%20Board.png"></img>
+<li><h3>จากนั้นทดลองสร้างโปรเจคเพื่อ Compile Code ภาษา ฺBash Shell Script โดยการคลิกที่ New Item จากนั้นเลือก Freestyle Project ตั้งชื่อ Project ให้เสร็จแล้วกด Ok จะได้ผลลัพธืดังภาพ ในที่นี้ตั้งชื่อ Project ว่า Supapong Sakulkoo</h3></li>
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Screen%20Shot%202564-02-24%20at%2002.36.44.png"></img>
+<li><h3>ต่อมาให้ตั้งค่า configuration ใน project โดยให้คลิกที่ Source Code Management Tab แล้วใส่ code ที่เราต้องการลงไป</h3></li>
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Screen%20Shot%202564-02-24%20at%2002.39.43.png"></img>
+<li><h3>จากนั้นกด Save แล้วคลิก Build จะได้ผลลัพธ์ดังภาพ</h3></li>
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Screen%20Shot%202564-02-24%20at%2002.40.05.png"></img>
+<li><h3>จากนั้น</h3></li>
+
