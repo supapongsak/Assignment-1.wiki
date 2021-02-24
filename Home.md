@@ -26,4 +26,8 @@ brew cask install adoptopenjdk/openjdk/adoptopenjdk8</pre>
 <li><h3>จากนั้นกด Save แล้วคลิก Build จะได้ผลลัพธ์ดังภาพ</h3></li>
 <img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Screen%20Shot%202564-02-24%20at%2002.40.05.png"></img>
 <li><h3>จากนั้น</h3></li>
+<h1>การติดตั้งและตั้งค่า Robotframework Plugin </h1>
+<h3>เบื้องต้นให้ไปที่ Manage Jenkins -> Manage Plugin -> Installed และค้นหาคำว่า Robot Framework Plugin ตรงช่อง Search จะได้ดังภาพแล้วกดติดตั้ง</h3>
+<img></img>
 
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Install%20Robot%20Framework%20Plugin.png"></img>
