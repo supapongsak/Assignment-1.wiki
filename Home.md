@@ -43,3 +43,8 @@ brew cask install adoptopenjdk/openjdk/adoptopenjdk8</pre>
 <h3>ขั้นแรกเราจะต้องไปติดตั้ง Plugin ของ Github ที่ชืิื่อว่า Github Pull Request Plugin ก่อน แล้วทำการติดตั้ง เหมือนตอนติดตั้ง Robot Framework Plugin</h3>
 <img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Git1.png"><img>
 <img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Git2.png"><img>
+<h3>จากนั้นทำการสร้างโปรเจคเหมือนเดิมโดยไปที่ New Item -> Freestyle Project ตั้งชื่อให้มันแล้วกด ok</h3>
+<h3>จากนั้นทำการตั้งค่า Configuration ของ Project ดังภาพ</h3>
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Pull%20Git%20.png"></img>
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Pull%20Git%202.png"></img>
+<h3>Note : Repository URL คือ Remote Repository ที่ Jenkins จะไปทำการดึง Pull มา</h3>
