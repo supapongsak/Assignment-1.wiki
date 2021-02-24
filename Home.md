@@ -26,8 +26,15 @@ brew cask install adoptopenjdk/openjdk/adoptopenjdk8</pre>
 <li><h3>จากนั้นกด Save แล้วคลิก Build จะได้ผลลัพธ์ดังภาพ</h3></li>
 <img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Screen%20Shot%202564-02-24%20at%2002.40.05.png"></img>
 <li><h3>จากนั้น</h3></li>
-<h1>การติดตั้งและตั้งค่า Robotframework Plugin </h1>
+<h1>😍 3. การติดตั้ง Robotframework Plugin </h1>
 <h3>เบื้องต้นให้ไปที่ Manage Jenkins -> Manage Plugin -> Installed และค้นหาคำว่า Robot Framework Plugin ตรงช่อง Search จะได้ดังภาพแล้วกดติดตั้ง</h3>
 <img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Install%20Plugin.png"></img>
 <img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Search%20Robot.png"></img>
 <img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Install%20Robot%20Framework%20Plugin.png"></img>
+<h1>😍 4. การติดตั้งค่า Robotframework Plugin </h1>
+<h3>สร้างโปรเจคโดยการไปที่ New Item แล้วเลือก Freestyle Project จากนั้นใส่ชื่อโปรเจคเหมือนเดิม แล้วกด Ok</h3>
+</h3>จากนั้น ตั้งค่าต่างๆใน Configuration ของ Project ตามนี้ ตามภาพด้านล่าง</h3>
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Screen%20Shot%202564-02-24%20at%2017.13.46.png"></img>
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Screen%20Shot%202564-02-24%20at%2017.14.04.png"></img>
+<h3>ในกรณีนี้ผมจะใช้ github project ที่เตรียมไว้ มาใช้ในการทดสอบ robotgramework ก็จะต้องตั้งค่าในส่วนของ git เพื่อให้ jenkins ไป clone โปรเจคตรงนี้มาได้ แล้วถึงจะไปทดสอบด้วย robot framework ได้</h3>
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Screen%20Shot%202564-02-24%20at%2017.13.33.png"></img>
