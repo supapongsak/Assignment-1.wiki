@@ -39,3 +39,7 @@ brew cask install adoptopenjdk/openjdk/adoptopenjdk8</pre>
 <h3>ในกรณีนี้ผมจะใช้ github project ที่เตรียมไว้ มาใช้ในการทดสอบ robotgramework ก็จะต้องตั้งค่าในส่วนของ git เพื่อให้ jenkins ไป clone โปรเจคตรงนี้มาได้ แล้วถึงจะไปทดสอบด้วย robot framework ได้</h3>
 <img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Screen%20Shot%202564-02-24%20at%2017.13.33.png"></img>
 <h3>เมื่อตั้งค่าเสร็จทุกอย่างแล้วก็กด Apply -> Save -> Build เลย</h3>
+<h1>การตั้งค่า Jenkins ให้ Pull Github ได้</h1>
+<h3>ขั้นแรกเราจะต้องไปติดตั้ง Plugin ของ Github ที่ชืิื่อว่า Github Pull Request Plugin ก่อน แล้วทำการติดตั้ง เหมือนตอนติดตั้ง Robot Framework Plugin</h3>
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Git1.png"><img>
+<img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Git2.png"><img>
