@@ -38,3 +38,4 @@ brew cask install adoptopenjdk/openjdk/adoptopenjdk8</pre>
 <img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Screen%20Shot%202564-02-24%20at%2017.14.04.png"></img>
 <h3>ในกรณีนี้ผมจะใช้ github project ที่เตรียมไว้ มาใช้ในการทดสอบ robotgramework ก็จะต้องตั้งค่าในส่วนของ git เพื่อให้ jenkins ไป clone โปรเจคตรงนี้มาได้ แล้วถึงจะไปทดสอบด้วย robot framework ได้</h3>
 <img src="https://github.com/supapongsak/Assignment-1/blob/main/image_jenkins/Screen%20Shot%202564-02-24%20at%2017.13.33.png"></img>
+<h3>เมื่อตั้งค่าเสร็จทุกอย่างแล้วก็กด Apply -> Save -> Build เลย</h3>
